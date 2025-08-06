@@ -3,3 +3,4 @@ collected_files/
 filtered_files/
 filtered_filtered_files/
 logs/
+*.zip
